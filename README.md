@@ -1,8 +1,15 @@
 # MovieMatch — Hybrid Movie Recommendation System
 
-An end-to-end, production-structured Machine Learning movie recommendation engine and dark-themed interactive **Streamlit** web application (**MovieMatch**) built on the **MovieLens Latest Small** dataset.
+**Live Web App:** **<https://movie-recommendation-system-jyjatt7y36suhiejngye6t.streamlit.app/>**
+
+An end-to-end, production-structured Machine Learning movie recommendation engine and dark-themed interactive **Streamlit** web application (**MovieMatch**) built on the **MovieLens Latest Small** dataset and deployed on **Streamlit Community Cloud**.
 
 The project compares five recommendation paradigms—**Popularity-Based Filtering**, **Content-Based Filtering**, **Item-Based KNN Collaborative Filtering**, **SVD Matrix Factorization**, and an **Adaptive Cold-Start Hybrid System**—evaluated via **per-user chronological train-test splitting** on **Precision@10**, **Recall@10**, **NDCG@10**, and **RMSE**.
+
+### Technology Stack
+- **Machine Learning & Data:** Python, NumPy, Pandas, SciPy, Scikit-learn (`TfidfVectorizer`, `NearestNeighbors`, `TruncatedSVD`)
+- **Visualization & UI:** Streamlit, Plotly, Matplotlib, Seaborn
+- **Hosting & Tooling:** Streamlit Community Cloud (Free Tier), Jupyter Notebook, Git & GitHub
 
 ---
 
@@ -218,6 +225,11 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/movie_recommendati
 
 ## Steps to Run the Streamlit Application
 
+### Live Public Deployment
+Open the hosted application directly in your browser (no local setup required):
+- **Live URL:** <https://movie-recommendation-system-jyjatt7y36suhiejngye6t.streamlit.app/>
+
+### Run Locally
 ```bash
 streamlit run app.py
 ```
