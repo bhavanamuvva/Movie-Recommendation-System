@@ -1,0 +1,5 @@
+Model,RMSE
+Popularity-Based,1.0236
+KNN Collaborative,1.035
+SVD,1.0457
+Hybrid,0.9685

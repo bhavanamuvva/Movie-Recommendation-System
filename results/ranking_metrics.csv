@@ -1,0 +1,6 @@
+Model,Precision@10,Recall@10,NDCG@10,Evaluated Users
+Popularity-Based,0.0206,0.0169,0.03,592
+Content-Based,0.0037,0.0068,0.0055,592
+KNN Collaborative,0.0762,0.0767,0.1026,592
+SVD,0.0777,0.0737,0.0998,592
+Hybrid,0.0846,0.083,0.1103,592
